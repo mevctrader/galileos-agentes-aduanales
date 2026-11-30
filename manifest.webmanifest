@@ -1,0 +1,26 @@
+{
+  "name": "Galileo's Agentes Aduanales",
+  "short_name": "Galileo's",
+  "description": "Rastreo de expedientes, asistente Galo y herramientas aduaneras para importar y exportar en Venezuela.",
+  "lang": "es-VE",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#06183d",
+  "theme_color": "#0a2a66",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Rastrear expediente", "short_name": "Rastrear", "url": "./?app=1#rastreo", "icons": [{ "src": "icons/shortcut.png", "sizes": "96x96" }] },
+    { "name": "Preguntar a Galo", "short_name": "Galo", "url": "./?app=1#galo", "icons": [{ "src": "icons/shortcut.png", "sizes": "96x96" }] },
+    { "name": "Herramientas", "short_name": "Herramientas", "url": "./?app=1#herramientas", "icons": [{ "src": "icons/shortcut.png", "sizes": "96x96" }] }
+  ]
+}
